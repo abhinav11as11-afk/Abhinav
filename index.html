@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HelioTrack | Heliotropic Solar Tracking System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fa;
+    color:#333;
+}
+
+/* Navigation */
+nav{
+    background:#0f2027;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+nav h2{
+    color:#FFD700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#FFD700;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1509395176047-4a66953fd231');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* Sections */
+section{
+    padding:70px 8%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0f2027;
+    font-size:32px;
+}
+
+.section-content{
+    max-width:1000px;
+    margin:auto;
+    line-height:1.8;
+    font-size:17px;
+}
+
+.section-content img{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+}
+
+/* About Us */
+.team{
+    text-align:center;
+}
+
+.team ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.team li{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* Footer */
+footer{
+    background:#0f2027;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>HelioTrack</h2>
+    <ul>
+        <li><a href="#about">About System</a></li>
+        <li><a href="#working">Working</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#team">About Us</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <div>
+        <h1>Heliotropic Solar Tracking System</h1>
+        <p>Maximizing Solar Energy Efficiency Through Intelligent Sun Tracking</p>
+    </div>
+</div>
+
+<section id="about">
+    <h2>About The System</h2>
+    <div class="section-content">
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+        <p>
+        The Heliotropic Solar Tracking System is an advanced renewable energy solution
+        designed to automatically adjust solar panels according to the movement of the sun.
+        Unlike traditional fixed solar panels, this system continuously tracks the sun's path
+        from sunrise to sunset. By maintaining a perpendicular alignment to sunlight,
+        it significantly increases the energy output.
+        <br><br>
+        Research shows that solar tracking systems can improve efficiency by 30–40%.
+        This makes them highly effective for smart cities, solar farms, and sustainable
+        energy applications. The system ensures optimal sunlight absorption,
+        reduces energy wastage, and contributes to environmental sustainability.
+        </p>
+    </div>
+</section>
+
+<section id="working">
+    <h2>How The System Works</h2>
+    <div class="section-content">
+        <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9">
+        <p>
+        The system operates using Light Dependent Resistors (LDRs) that detect sunlight intensity.
+        Two or more sensors are placed strategically on the solar panel.
+        When sunlight intensity differs between sensors, the microcontroller processes
+        the voltage difference.
+        <br><br>
+        Based on this data, servo motors rotate the panel toward the direction
+        of higher light intensity. This adjustment happens continuously throughout the day.
+        At sunset, the system automatically resets to its original east-facing position,
+        preparing for the next sunrise.
+        <br><br>
+        This automation reduces manual effort and ensures maximum solar energy generation.
+        </p>
+    </div>
+</section>
+
+<section id="features">
+    <h2>Key Features</h2>
+    <div class="section-content">
+        <img src="https://images.unsplash.com/photo-1505739777635-44e53e8a7d4b">
+        <p>
+        ✔ Dual-axis solar tracking mechanism for horizontal and vertical movement.
+        <br><br>
+        ✔ Intelligent light sensing using LDR sensors.
+        <br><br>
+        ✔ Microcontroller-based automated control system.
+        <br><br>
+        ✔ Servo motor precision for accurate positioning.
+        <br><br>
+        ✔ 30–40% increased efficiency compared to fixed solar panels.
+        <br><br>
+        ✔ Eco-friendly and sustainable renewable energy solution.
+        </p>
+    </div>
+</section>
+
+<section id="team">
+    <h2>About Us</h2>
+    <div class="section-content team">
+        <h3>Heliotropic Solar Tracking System</h3>
+        <p>Developed for Science & Innovation Competition 2026</p>
+
+        <ul>
+            <li>Varsh Shree</li>
+            <li>Abhinav Anand</li>
+            <li>Abhinav Kumar</li>
+            <li>Rochak</li>
+            <li>Ashmit Raj</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+© 2026 HelioTrack | Renewable Energy Innovation Project
+</footer>
+
+</body>
+</html>
